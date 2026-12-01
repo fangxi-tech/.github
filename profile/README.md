@@ -14,9 +14,9 @@
 
 | Repository | Description |
 | --- | --- |
-| [`geo-site-audit`](https://github.com/fangxi-tech/geo-site-audit) | Zero-dependency Node.js 20+ CLI & GitHub Action to audit initial-HTML readability, RFC 9309 AI crawler rules, indexing directives, Schema.org JSON-LD, sitemaps, and `/llms.txt`. |
-| [`awesome-geo-papers`](https://github.com/fangxi-tech/awesome-geo-papers) | Machine-verified empirical paper tracker (`papers.json` + BibTeX + zero-drift bilingual READMEs) covering GEO measurement/intervention, AI market simulation, and synthetic user calibration. |
-| [`geo-buyer-prompts`](https://github.com/fangxi-tech/geo-buyer-prompts) | Brand-neutral bilingual benchmark of 120 realistic buyer-to-AI prompts (60 `en`/`zh-CN` paired scenarios across 5 industries) with a reproducible 5-metric GEO scoring rubric & spreadsheet. |
+| [`geo-site-audit`](https://github.com/fangxi-tech/geo-site-audit) | Zero-dependency Node.js 20+ CLI & GitHub Action to audit initial-HTML readability (with charset decoding & JS-shell capping), RFC 9309 AI crawler rules, indexing directives, Schema.org JSON-LD, sitemaps, and `/llms.txt`. |
+| [`awesome-geo-papers`](https://github.com/fangxi-tech/awesome-geo-papers) | Curated empirical paper tracker (18 papers: peer-reviewed & preprints explicitly labeled; title/author verified via official arXiv & Crossref APIs; `papers.json` + BibTeX + zero-drift bilingual READMEs) covering GEO and AI market simulation. |
+| [`geo-buyer-prompts`](https://github.com/fangxi-tech/geo-buyer-prompts) | 12 brand-neutral bilingual (`en`/`zh-CN`) prompt templates with a zero-dependency brand-profile generator (`instantiate.mjs`) and versioned scoring sheets, plus 120 handcrafted reference prompts across 5 industries & a 5-metric GEO rubric. |
 
 ---
 
