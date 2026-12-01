@@ -16,6 +16,7 @@
 | --- | --- |
 | [`geo-site-audit`](https://github.com/fangxi-tech/geo-site-audit) | Zero-dependency Node.js 20+ CLI & GitHub Action to audit initial-HTML readability, RFC 9309 AI crawler rules, indexing directives, Schema.org JSON-LD, sitemaps, and `/llms.txt`. |
 | [`awesome-geo-papers`](https://github.com/fangxi-tech/awesome-geo-papers) | Machine-verified empirical paper tracker (`papers.json` + BibTeX + zero-drift bilingual READMEs) covering GEO measurement/intervention, AI market simulation, and synthetic user calibration. |
+| [`geo-buyer-prompts`](https://github.com/fangxi-tech/geo-buyer-prompts) | Brand-neutral bilingual benchmark of 120 realistic buyer-to-AI prompts (60 `en`/`zh-CN` paired scenarios across 5 industries) with a reproducible 5-metric GEO scoring rubric & spreadsheet. |
 
 ---
 
